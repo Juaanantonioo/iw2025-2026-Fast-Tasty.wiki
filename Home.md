@@ -4,12 +4,11 @@
 
 ---
 
-## 👥 Equipo de Desarrollo
-- **Juan Antonio Salvado García**  
-- **David Conde Salado**  
-- **Juan Edriss Bueno Smidi**  
-- **Elías Berbel Cuéllar**  
-
+## 👥 Equipo de Desarrollo y roles definidos
+- **Juan Antonio Salvado García** encargado de  
+- **David Conde Salado**  encargado de
+- **Juan Edriss Bueno Smidi**  encargado de
+- **Elías Berbel Cuéllar**   encargado de 
 ---
 
 ## 🧭 Introducción  
