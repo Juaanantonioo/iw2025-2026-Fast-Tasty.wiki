@@ -5,7 +5,7 @@
 ---
 
 ## 👥 Equipo de Desarrollo y roles definidos
-- **Juan Antonio Salvado García** encargado de los roles administrador de sistema, programador, tester y scrum master.
+- **Juan Antonio Salvado García** encargado de los roles administrador de sistema, programador y tester.
 - **David Conde Salado**  encargado de los roles analista de datos,arquitecto software, programador y tester.
 - **Juan Edriss Bueno Smidi**  encargado de los roles diseñador de la interfaz de usuario, programador, owner y tester.
 - **Elías Berbel Cuéllar**   encargado de los roles arquitecto software, scrum master, programador y tester.
