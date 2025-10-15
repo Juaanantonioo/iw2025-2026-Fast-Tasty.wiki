@@ -58,7 +58,7 @@ El trabajo se desarrolla en el contexto de una *start-up tecnológica* orientada
 | Gestión de dependencias | **Apache Maven** |
 | Control de versiones | **Git / GitHub** |
 | Entorno de desarrollo | VS code |
-| Base de datos | PostgreSQL / H2 (entorno local) |
+| Base de datos | Mysql / H2 (entorno local) |
 
 ---
 
