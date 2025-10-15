@@ -121,3 +121,6 @@ Se entregará al profesor la **URL de acceso** junto con las **credenciales de a
 ## 📜 Licencia  
 Este proyecto se distribuye bajo licencia **MIT**, permitiendo su uso, modificación y distribución con atribución al equipo desarrollador.  
 
+## Periodicidad de reuniones y dinámica SCRUM 
+Cada semana haremos una reunión para poner en común las mejoras sobre el proyecto.
+
