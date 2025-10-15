@@ -57,8 +57,8 @@ El trabajo se desarrolla en el contexto de una *start-up tecnológica* orientada
 | Framework frontend | **Vaadin 24+** |
 | Gestión de dependencias | **Apache Maven** |
 | Control de versiones | **Git / GitHub** |
-| Entorno de desarrollo | VS code |
-| Base de datos | Mysql / H2 (entorno local) |
+| Entorno de desarrollo | **VS code** |
+| Base de datos | **Mysql / H2 (entorno local)** |
 
 ---
 
