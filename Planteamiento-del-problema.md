@@ -1,5 +1,3 @@
-# Planteamiento del problema
-
 ## ✅ Requisitos funcionales (MVP)
 
 ### Front-office (cliente)
