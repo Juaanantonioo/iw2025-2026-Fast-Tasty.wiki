@@ -59,9 +59,7 @@
 - **Privacidad**: datos personales solo para la entrega y comunicación del pedido; no compartir con terceros.
 
 # 🎭 Diagrama de casos de uso (Mermaid)
-
-> Pega tal cual en Notion dentro de un bloque ```mermaid
-> 
+ 
 
 ```mermaid
 flowchart LR
