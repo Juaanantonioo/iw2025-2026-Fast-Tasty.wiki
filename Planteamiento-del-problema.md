@@ -58,7 +58,7 @@
 - **Licencia**: **MIT**; repo público y documentación mínima en Wiki.
 - **Privacidad**: datos personales solo para la entrega y comunicación del pedido; no compartir con terceros.
 
-# 🎭 Diagrama de casos de uso (Mermaid)
+# 🎭 Diagrama de casos de uso
  
 
 ```mermaid
