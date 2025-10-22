@@ -1,41 +1,74 @@
-# 📋 Especificación de Requisitos Funcionales
+📋 Especificación de Requisitos Funcionales
+🛍️ Cliente (Front-Office)
+Navegación y búsqueda
 
-## 🛍️ Cliente (Front-Office)
+Explorar carta de productos disponibles.
 
-### 🎯 Navegación y Búsqueda
-- **📋 Explorar carta** de productos
-- **🔍 Buscar producto** por nombre o categoría
-- **👀 Consultar detalles** de producto (descripción, precio, imagen)
+Buscar producto por nombre o categoría.
 
-### 🛒 Gestión de Pedidos
-- **🎨 Personalizar producto** antes de añadir al carrito
-- **✏️ Modificar pedido** (editar cantidades o eliminar productos)
-- **🚀 Realizar pedido** con opción de personalización
-- **🧮 Calcular total** del pedido (subtotal + envío + impuestos)
+Consultar detalles del producto (nombre, descripción, precio, imagen).
 
-### 💳 Proceso de Pago
-- **💰 Realizar pago** con opciones:
-  - 💳 Pago con tarjeta
-  - 📄 Pago con cheque
+Gestión de pedidos
 
-### 📊 Seguimiento y Gestión
-- **📦 Seguir pedido** con estados:
-  ```mermaid
-  graph LR
-    A[📥 Recibido] --> B[👨‍🍳 En preparación] --> C[🚚 En reparto] --> D[✅ Entregado]
+Hacer pedido seleccionando uno o varios productos.
 
-## 🏢 Módulo de Administrador (Back-Office)
+Personalizar producto del pedido (por ejemplo: tamaño, ingredientes, acompañamientos).
 
-### 🔐 Acceso y Seguridad
+Modificar pedido antes de su confirmación (editar cantidades o eliminar productos).
 
-| Funcionalidad | Descripción | Icono |
-|---------------|-------------|-------|
-| **Login Administrativo** | Acceso seguro al panel de control | 🔑 |
-| **Registro de Staff** | Crear nuevas cuentas de administrador | 👥 |
-| **Gestión de Permisos** | Control de acceso por roles | 🛡️ |
+Calcular total del pedido (subtotal + envío + impuestos).
 
-### 📊 Gestión de Contenido
+Cancelar pedido mientras esté en estado “Recibido”.
 
+Proceso de pago
 
+Realizar pago al confirmar el pedido.
 
-<img width="736" height="821" alt="caso de uso" src="https://github.com/user-attachments/assets/917d85c6-dcbd-4cb3-8cd3-8e5ed88cb8fa" />
+Pago con tarjeta.
+
+Pago con cheque.
+
+Seguimiento y cuenta
+
+Registro / Login del cliente.
+
+Seguimiento del pedido (ver estado actual).
+
+Estados: Recibido → En preparación → En reparto → Entregado.
+
+🏢 Administrador (Back-Office)
+Acceso y autenticación
+
+Login / Registro de administrador.
+
+Acceso seguro al panel de control.
+
+Gestión de catálogo
+
+Gestionar categorías: crear, editar, eliminar o activar/desactivar categorías.
+
+Gestionar productos: alta, edición, activación/desactivación, actualización de precio e imagen.
+
+Gestionar menú del restaurante (productos visibles o no en la carta).
+
+Gestión de pedidos
+
+Visualizar pedidos recibidos en tiempo real.
+
+Visualizar pedido concreto con sus detalles.
+
+Actualizar estado del pedido (Recibido → En preparación → En reparto → Entregado).
+
+Configuración del negocio
+
+Configurar horarios de apertura y recepción de pedidos.
+
+⚙️ Funciones del sistema (automáticas)
+
+Calcular total del pedido (subtotal + envío + impuestos).
+
+Validar datos de entrada en formularios (cliente y administrador).
+
+Control de sesión para usuarios y administradores.
+
+<img width="736" height="821" alt="caso de uso" src="https://github.com/user-attachments/assets/917d85c6-dcbd-4cb3-8cd3-8e5ed88cb8fa" />
