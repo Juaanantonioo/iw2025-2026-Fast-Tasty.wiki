@@ -1,4 +1,4 @@
-## ✅ Requisitos funcionales (MVP)
+## ✅ Requisitos funcionales
 
 ### Front-office (cliente)
 
@@ -30,7 +30,7 @@
     - Gastos de envío e impuestos.
 - **Métricas básicas**: nº de pedidos, ticket medio, top productos (día/semana).
 
-### Evolutivos (opcionales)
+### Evolutivos 
 
 - Pago real (Stripe/PayPal).
 - Notificaciones (email/SMS) por cambio de estado.
