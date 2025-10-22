@@ -1,5 +1,7 @@
 📋 Especificación de Requisitos Funcionales
+
 🛍️ Cliente (Front-Office)
+
 🔎 Navegación y búsqueda
 
 Explorar carta de productos disponibles.
