@@ -24,9 +24,9 @@
   graph LR
     A[📥 Recibido] --> B[👨‍🍳 En preparación] --> C[🚚 En reparto] --> D[✅ Entregado]
 
-# 🏢 Módulo de Administrador (Back-Office)
+## 🏢 Módulo de Administrador (Back-Office)
 
-## 🔐 Acceso y Seguridad
+### 🔐 Acceso y Seguridad
 
 | Funcionalidad | Descripción | Icono |
 |---------------|-------------|-------|
@@ -34,7 +34,7 @@
 | **Registro de Staff** | Crear nuevas cuentas de administrador | 👥 |
 | **Gestión de Permisos** | Control de acceso por roles | 🛡️ |
 
-## 📊 Gestión de Contenido
+### 📊 Gestión de Contenido
 
 ### 🗂️ Categorías
 ```mermaid
