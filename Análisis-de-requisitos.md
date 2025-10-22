@@ -1,3 +1,61 @@
-## ✅ Requisitos funcionales ### Front-office (cliente) - *Explorar carta* por categorías y *buscar* productos. - *Ver detalle de producto* con descripción y precio - *Añadir al carrito, editar cantidades y eliminar. - **Calcular total* (subtotal + envío). - *Checkout* con: - Datos de contacto y *dirección de entrega. - **Franja horaria* u “ahora”. - *Método de pago: contra reembolso o **simulado ( Ya que no meteremos tarjetas reales). - **Confirmación de pedido* y *seguimiento de estado: Recibido → En preparación → En reparto → Entregado. - **Cuenta opcional* (registro/login) o *checkout como invitado. - **Cancelar pedido* por el cliente mientras esté en estado “Recibido”. ### Back-office (negocio) - *Autenticación* de *ADMIN/STAFF. - **Gestión de catálogo: - Categorías: alta/edición/activación (marcar visible o no visible en la carta). - Productos: alta/edición/activación, precio, imagen. - **Gestión de pedidos: - Listado en tiempo real. - Cambio de estado y tiempo estimado. - Búsqueda por fecha/estado. - **Configuración del local: - Horarios de apertura/recepción de pedidos. - Radio de reparto / códigos postales. - Gastos de envío e impuestos. - **Métricas básicas: nº de pedidos, ticket medio, top productos (día/semana). ### Evolutivos - Pago real (Stripe/PayPal). - Notificaciones (email/SMS) por cambio de estado. - Multi-tienda y roles por tienda. - Cupones y programa de fidelización. --- ## 🛡️ Requisitos no funcionales - **Tecnología: Java 25 , Spring Boot 3, Vaadin 24+, MySQL (prod), Maven, IntelliJ. - **Rendimiento: - **Disponibilidad: - **Seguridad: - **Autenticación de doble factor* - *Contraseñas robustas* - *Validación de entrada* y control de sesión (cookies). - *Persistencia: - **Calidad: - **Usabilidad: responsive; flujo de compra ≤ **4 pantallas; accesibilidad básica (labels, foco, contraste). - **Observabilidad: logs estructurados (JSON o MDC con correlation-id) y métricas simples. - **Internacionalización: textos externalizados (es/en) preparado, aunque MVP en **es. - **Licencia: **MIT; repo público y documentación mínima en Wiki. - **Privacidad*: datos personales solo para la entrega y comunicación del pedido; no compartir con terceros. # 🎭 Diagrama de casos de uso
+Requisitos funcionales
+👤 Cliente (Front-office)
+
+Explorar carta de productos.
+
+Buscar producto por nombre o categoría.
+
+Consultar detalles de un producto (descripción, precio, imagen).
+
+Personalizar producto del pedido antes de añadirlo al carrito.
+
+Modificar pedido (editar cantidades o eliminar productos).
+
+Realizar pedido con opción de personalización y detalles adicionales.
+
+Realizar pago, con opciones:
+
+Pago con cheque.
+
+Pago con tarjeta.
+
+Seguir pedido (estado: recibido → en preparación → en reparto → entregado).
+
+Cancelar pedido mientras esté en estado “recibido”.
+
+Registro / Login de usuario (opcional).
+
+Calcular total del pedido (subtotal + envío + impuestos).
+
+🧑‍💼 Administrador / Staff (Back-office)
+
+Login / Registro admin para acceder al panel de control.
+
+Gestionar categorías (crear, editar, eliminar, activar/desactivar).
+
+Gestionar productos (crear, editar, eliminar, precio, imagen).
+
+Gestionar menú general del restaurante.
+
+Actualizar estado de pedido (recibido → preparación → reparto → entregado).
+
+Visualizar pedidos en tiempo real.
+
+Visualizar pedido concreto (detalle del pedido).
+
+Configurar horario de atención y recepción de pedidos.
+
+⚙️ Sistema (Automático)
+
+Calcular total (subtotal + envío + impuestos).
+
+🧩 Relaciones del diagrama
+
+<<include>> — “Realizar pago” incluye las opciones “Pago con cheque” y “Pago con tarjeta”.
+
+<<extend>> — “Consultar detalles” y “Personalizar producto” extienden el caso “Hacer pedido”.
+
+<<extend>> — “Visualizar pedido concreto” extiende “Visualizar pedidos”.
+
 
 <img width="736" height="821" alt="caso de uso" src="https://github.com/user-attachments/assets/917d85c6-dcbd-4cb3-8cd3-8e5ed88cb8fa" />
