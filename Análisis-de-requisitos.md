@@ -28,7 +28,7 @@ Registro / Login de usuario (opcional).
 
 Calcular total del pedido (subtotal + envío + impuestos).
 
-🧑‍💼 Administrador / Staff (Back-office)
+Administrador / Staff (Back-office)
 
 Login / Registro admin para acceder al panel de control.
 
@@ -46,11 +46,11 @@ Visualizar pedido concreto (detalle del pedido).
 
 Configurar horario de atención y recepción de pedidos.
 
-⚙️ Sistema (Automático)
+Sistema (Automático)
 
 Calcular total (subtotal + envío + impuestos).
 
-🧩 Relaciones del diagrama
+Relaciones del diagrama
 
 include — “Realizar pago” incluye las opciones “Pago con cheque” y “Pago con tarjeta”.
 
