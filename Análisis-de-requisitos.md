@@ -1,5 +1,6 @@
 Requisitos funcionales
-👤 Cliente (Front-office)
+
+Cliente (Front-office)
 
 Explorar carta de productos.
 
@@ -51,11 +52,11 @@ Calcular total (subtotal + envío + impuestos).
 
 🧩 Relaciones del diagrama
 
-<<include>> — “Realizar pago” incluye las opciones “Pago con cheque” y “Pago con tarjeta”.
+include — “Realizar pago” incluye las opciones “Pago con cheque” y “Pago con tarjeta”.
 
-<<extend>> — “Consultar detalles” y “Personalizar producto” extienden el caso “Hacer pedido”.
+extend — “Consultar detalles” y “Personalizar producto” extienden el caso “Hacer pedido”.
 
-<<extend>> — “Visualizar pedido concreto” extiende “Visualizar pedidos”.
+extend — “Visualizar pedido concreto” extiende “Visualizar pedidos”.
 
 
 <img width="736" height="821" alt="caso de uso" src="https://github.com/user-attachments/assets/917d85c6-dcbd-4cb3-8cd3-8e5ed88cb8fa" />
