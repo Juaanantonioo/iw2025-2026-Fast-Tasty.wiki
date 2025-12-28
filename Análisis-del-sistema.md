@@ -1,0 +1,1 @@
+Aquí irá el análisis del sistema
