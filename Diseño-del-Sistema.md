@@ -23,11 +23,17 @@ También añadir que he incluido lo más relevante del proyecto en este diagrama
 **Suposiciones del diagrama:**
 
 Un Usuario realiza uno o más Pedidos.
+
 Un Pedido tiene una Factura.
+
 Un Operario cierra una Caja pero una Caja la pueden cerrar entre varios Operarios.
+
 Un Admin crea un Cliente (cliente en el diagrama se denota como restaurante particular).
+
 Una LineaPedido pide un Producto pero un Producto puede ser pedido por más de una LineaPedido.
+
 Un Producto pertenece a una Categoría.
+
 Un Producto puede tener más de un Alergeno.
 
 
