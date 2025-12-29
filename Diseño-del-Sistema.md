@@ -38,6 +38,23 @@ Un Producto puede tener más de un Alergeno.
 - **/Total** = Suma del atributo /Importe de la clase LineaPedido de todos los objetos de LineaPedido del Pedido (Clase Pedido)
 
 
+### **Diagrama de arquitectura física**
+
+En este diagrama se representa el despliegue físico de la aplicación y la comunicación entre sus componentes principales.
+
+- **Cliente**: el usuario accede desde un **navegador web**, consumiendo la interfaz construida con **Vaadin**.  
+- **Servidor**: la aplicación se ejecuta como un servicio **Java (Spring Boot + Vaadin)**. La autenticación y autorización se gestionan con **Spring Security**. La lógica de negocio se organiza en **servicios**  y el acceso a datos se realiza mediante **repositorios (Spring Data JPA)**.  
+- **Base de datos**: persistencia en **MySQL**, donde se almacenan entidades como pedidos, usuarios, cierres de caja, productos, etc.
+
+### **Comunicación**
+- **Cliente → Servidor**: petición web **HTTP** (en nuestro despliegue la aplicación expone el servicio en el **puerto 5000**).  
+- **Servidor → MySQL**: conexión a base de datos mediante **JDBC** (a través del datasource y JPA/Hibernate).
+
+
+<img width="1340" height="486" alt="image" src="https://github.com/user-attachments/assets/c58c6f75-a905-49e2-ac94-a7e8cecf2871" />
+
+
+
 
 
 
