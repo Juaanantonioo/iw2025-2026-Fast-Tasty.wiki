@@ -38,7 +38,7 @@ Un Producto puede tener más de un Alergeno.
 - **/Total** = Suma del atributo /Importe de la clase LineaPedido de todos los objetos de LineaPedido del Pedido (Clase Pedido)
 
 
-### **Diagrama de arquitectura física**
+## **Diagrama de arquitectura física**
 
 En este diagrama se representa el despliegue físico de la aplicación y la comunicación entre sus componentes principales.
 
