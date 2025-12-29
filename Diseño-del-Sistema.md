@@ -8,5 +8,7 @@ Este diagrama muestra la estructura del código siguiendo una separación por ca
 
 Las flechas representan dependencias de uso. En la parte inferior se incluyen ejemplos concretos de flujo para las vistas más relevantes como son los pedidos, stock, etc.
 
+También añadir que he incluido lo más relevante del proyecto en este diagrama.
+
 ## Diagrama
 ![Diagrama sin título (1)](https://github.com/user-attachments/assets/213c7285-9283-4148-ab74-6771b2f7dd15)
