@@ -1,4 +1,4 @@
-##Diagrama de código UML
+## Diagrama de código UML
 
 Este diagrama muestra la estructura del código siguiendo una separación por capas:
 
