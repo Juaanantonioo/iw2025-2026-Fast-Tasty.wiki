@@ -33,9 +33,9 @@ Un Producto puede tener más de un Alergeno.
 
 **Atributos derivados:**
 
-/Importe= Cantidad*Precio (Clase LineaPedido).
-/TotalProd= Suma del atributo Cantidad de todos los objetos LineaPedido del Pedido (Clase Pedido).
-/Total= Suma del atributo /Importe de la clase LineaPedido de todos los objetos de LineaPedido del Pedido (Clase Pedido).
+- **/Importe** = Cantidad * Precio (Clase LineaPedido)
+- **/TotalProd** = Suma del atributo Cantidad de todos los objetos LineaPedido del Pedido (Clase Pedido)
+- **/Total** = Suma del atributo /Importe de la clase LineaPedido de todos los objetos de LineaPedido del Pedido (Clase Pedido)
 
 
 
