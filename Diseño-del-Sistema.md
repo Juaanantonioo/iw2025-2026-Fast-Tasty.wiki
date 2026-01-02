@@ -77,6 +77,59 @@ Este diagrama (Nivel 1 del modelo C4) define los límites del sistema software, 
 <img width="1760" height="1360" alt="image" src="https://github.com/user-attachments/assets/47a3445a-8b75-4617-84ff-ecdea65f3482" />
 
 
+## Diagrama de Contenedores C4
+
+Diagrama de arquitectura que muestra los componentes ejecutables (contenedores) del sistema Fast&Tasty, sus responsabilidades y cómo se comunican entre sí.
+
+###  Contenedores Principales
+
+####  1. Interfaz Fast&Tasty (Frontend Web)    
+**Responsabilidades**:
+- Interfaces específicas para cada rol de usuario
+- Comunicación con backend
+- Gestión de sesiones en el cliente
+- Diseño responsive (móvil/tablet/desktop)
+
+####  2. Backend Fast&Tasty (Backend Web)  
+**Responsabilidades**:
+- Procesar toda la lógica de negocio
+- Autenticación y autorización por roles
+- Comunicación con base de datos
+- Integración con servicios externos
+
+**Endpoints principales**:
+ - Login y registro
+ - Gestión de pedidos
+ - Catálogo de productos
+ - Gestión de usuarios
+
+####  3. Fast&Tasty_ID (Base de Datos) 
+**Tecnología**: MySQL 
+**Almacena**:
+- Información de usuarios y permisos
+- Historial completo de pedidos
+- Catálogo de productos y precios
+- Inventario y existencias
+- Reportes y estadísticas
+
+###  Sistemas Externos Integrados
+
+####  1. Sistema de Pago (Simulación)
+- Procesamiento de pagos con tarjeta
+- Gestión de reembolsos y devoluciones
+- Seguridad PCI-DSS compliant
+- **API REST** con autenticación por tokens
+
+####  2. Google Maps API
+- Visualización de ubicación del restaurante
+- Tiempos estimados de entrega
+
+####  3. Servicio de Notificaciones
+- Envío de emails de confirmación
+- Envío de emails con datos del pedido o de reserva
+
+![Diagrama de contenedores](https://github.com/user-attachments/assets/02fb35d7-4899-4482-9b98-1b7c525a7a1e)
+
 
 
 
