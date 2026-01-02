@@ -1,5 +1,3 @@
-
-<img width="5740" height="5835" alt="diagrama_de_contexto" src="https://github.com/user-attachments/assets/1fba12a8-12b2-48dc-99f4-bd2549aeb89c" />
 ## Diagrama de código UML
 
 Este diagrama muestra la estructura del código siguiendo una separación por capas:
