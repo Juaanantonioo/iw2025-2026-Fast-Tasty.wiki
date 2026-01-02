@@ -74,7 +74,8 @@ Este diagrama (Nivel 1 del modelo C4) define los límites del sistema software, 
     - **Google Maps API**: Provee geolocalización y cálculo de distancias para el reparto.
     - **Servicios de Infraestructura**: Envío de correos electrónicos (notificaciones) y conexión con **Impresoras** para tickets físicos.
 
-<img width="1760" height="1360" alt="image" src="https://github.com/user-attachments/assets/35724243-72dd-4b73-ad55-ef061e1f9efd" />
+<img width="1760" height="1360" alt="image" src="https://github.com/user-attachments/assets/47a3445a-8b75-4617-84ff-ecdea65f3482" />
+
 
 
 
