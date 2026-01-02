@@ -61,7 +61,23 @@ En este diagrama se representa el despliegue físico de la aplicación y la comu
 <img width="1340" height="486" alt="image" src="https://github.com/user-attachments/assets/c58c6f75-a905-49e2-ac94-a7e8cecf2871" />
 
 
+## Diagrama de contexto
 
+Este diagrama (Nivel 1 del modelo C4) define los límites del sistema software, situando a la **App de Pedidos Web** como el nodo central de la operación. Muestra las interacciones con los distintos perfiles de usuario y las dependencias con sistemas externos.
 
+- **Actores (Usuarios)**:
+    - **Cliente**: Inicia el flujo realizando pedidos (delivery/takeaway).
+    - **Gestión**: El **Administrador** y el **Encargado** configuran el sistema y supervisan el negocio.
+    - **Operativa**: El **Operario** gestiona la caja y mostrador, el **Cocinero** recibe comandas en pantalla (KDS) y el **Repartidor** consulta rutas.
+- **Sistemas Externos**:
+    - **Pasarela de Pagos**: Procesa las transacciones económicas online.
+    - **Google Maps API**: Provee geolocalización y cálculo de distancias para el reparto.
+    - **Servicios de Infraestructura**: Envío de correos electrónicos (notificaciones) y conexión con **Impresoras** para tickets físicos.
+
+El sistema orquesta el flujo de información entre la sala, la cocina y la logística de reparto.
+
+![Diagrama de Contexto](
+<img width="5740" height="5835" alt="diagrama_de_contexto" src="https://github.com/user-attachments/assets/250c2aa3-d678-4175-abc5-8cbb4cacc080" />
+)
 
 
