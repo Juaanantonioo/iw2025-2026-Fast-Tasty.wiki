@@ -75,8 +75,7 @@ Este diagrama (Nivel 1 del modelo C4) define los límites del sistema software, 
     - **Servicios de Infraestructura**: Envío de correos electrónicos (notificaciones) y conexión con **Impresoras** para tickets físicos.
 
 El sistema orquesta el flujo de información entre la sala, la cocina y la logística de reparto.
-
-<img width="5740" height="5835" alt="diagrama_de_contexto" src="https://github.com/user-attachments/assets/587b0a54-970c-4fc4-8316-ddfe8d2be72a" />
+<img width="5740" height="5835" alt="diagrama_de_contexto" src="https://github.com/user-attachments/assets/2fe41854-235e-445e-89f4-6a6a79576d14" />
 
 
 
