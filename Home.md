@@ -1,4 +1,4 @@
-# DOCUMENTACIÓN DEL PROYECTO
+# DOCUMENTACIÓN FAST&TASTY
 
 - ## [Introducción](https://github.com/Juaanantonioo/iw2025-2026-Fast-Tasty/wiki/Introducci%C3%B3n)
 
