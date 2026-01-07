@@ -465,7 +465,7 @@
 
 ---
 
-### 📋 Matriz de Dependencias
+###  Matriz de Dependencias
 
 | Caso de Uso | Depende de | Extiende a | Incluye |
 |-------------|------------|------------|---------|
