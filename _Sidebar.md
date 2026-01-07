@@ -22,6 +22,8 @@
 
    -  #### [Funciones del sistema (automáticas)](https://github.com/Juaanantonioo/iw2025-2026-Fast-Tasty/wiki/An%C3%A1lisis-de-Requisitos#funciones-del-sistema-automáticas)
 
+ - ### [Modelo de Interfaz de usuario](https://github.com/Juaanantonioo/iw2025-2026-Fast-Tasty/wiki/An%C3%A1lisis-de-requisitos#modelo-de-interfaz-de-usuario)
+
 - ### [Especificación de Casos de Uso](https://github.com/Juaanantonioo/iw2025-2026-Fast-Tasty/wiki/An%C3%A1lisis-de-Requisitos#especificación-de-casos-de-uso)
    
    -  #### [Casos de Uso del Cliente](https://github.com/Juaanantonioo/iw2025-2026-Fast-Tasty/wiki/An%C3%A1lisis-de-Requisitos#casos-de-uso-del-cliente)
