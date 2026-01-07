@@ -86,8 +86,8 @@
          - **Frontend Vaadin**
 
 
+## [CI CD con Github Actions](https://github.com/Juaanantonioo/iw2025-2026-Fast-Tasty/wiki/CI-CD-con-Github-Actions)
 
 ---
 
 **Nota:** Todos los enlaces están estructurados para apuntar a secciones específicas dentro de la página "Diseño del Sistema" del wiki. Asegúrate de crear la página correspondiente con estos anchors.
-
