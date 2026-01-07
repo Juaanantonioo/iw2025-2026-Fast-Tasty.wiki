@@ -74,6 +74,51 @@
 - Validar datos de entrada en formularios (cliente y administrador)
 - Control de sesión para usuarios y administradores
 
+
+## Modelo de Interfaz de Usuario
+
+### **Estructura General de Navegación**
+
+| Rol | Vista | Ruta | Descripción |
+|-----|-------|------|-------------|
+| **Público** | | | |
+| | `LoginView` | `/login` | Página de inicio de sesión |
+| | `RegisterView` | `/register` | Página de registro |
+| **Cliente** | | | |
+| | `WelcomeView` | `/` | Página de inicio |
+| | `CartaView` | `/carta` | Catálogo de productos |
+| | `ProductView` | `/producto/{id}` | Detalles del producto |
+| | `MenuView` | `/menu` | Menús especiales |
+| | `CarritoView` | `/carrito` | Carrito de compras |
+| | `MyOrdersView` | `/mis-pedidos` | Historial de pedidos |
+| | `ClientOrdersView` | `/pedido/{id}` | Detalle de pedido |
+| | `ProfileView` | `/perfil` | Perfil del usuario |
+| | `RatingView` | `/valoraciones` | Valoraciones |
+| **Administrador** | | | |
+| | `AdminHomeView` | `/admin` | Dashboard administrativo |
+| | `AdminWelcomeView` | `/admin/welcome` | Bienvenida admin |
+| | `AdminUsersView` | `/admin/usuarios` | Gestión de usuarios |
+| | `AdminManagersView` | `/admin/encargados` | Gestión de encargados |
+| | `AdminFoodTypeView` | `/admin/categorias` | Gestión de categorías |
+| | `AdminAllergenView` | `/admin/alergenos` | Gestión de alérgenos |
+| | `AdminOffersView` | `/admin/ofertas` | Gestión de ofertas |
+| **Encargado** | | | |
+| | `ManagerHomeView` | `/manager` | Dashboard encargado |
+| | `ManagerUsersView` | `/manager/usuarios` | Gestión de usuarios |
+| **Operario** | | | |
+| | `OperatorHomeView` | `/operator` | Dashboard operario |
+| | `OperatorOrdersView` | `/operator/pedidos` | Gestión de pedidos |
+| | `OperatorStockView` | `/operator/stock` | Gestión de stock |
+| | `OperatorCashView` | `/operator/caja` | Gestión de caja |
+| | `OperatorStatsView` | `/operator/estadisticas` | Estadísticas |
+| **Cocinero** | | | |
+| | `CookHomeView` | `/cook` | Dashboard cocinero |
+| | `CookOrdersView` | `/cook/pedidos` | Pedidos en cocina |
+| **Repartidor** | | | |
+| | `DeliveryHomeView` | `/delivery` | Dashboard repartidor |
+| | `DeliveryOrdersView` | `/delivery/pedidos` | Pedidos asignados |
+
+
 ## Especificación de Casos de Uso Detallada y Casos de Uso
 
 ###  Casos de Uso del Cliente
