@@ -1,10 +1,6 @@
 # 📋 DOCUMENTACIÓN DEL PROYECTO
 
-## 📖 1. INTRODUCCIÓN
--  1.1. Visión del Proyecto
--  1.2. Objetivos y Alcance
--  1.3. Equipo de Desarrollo
--  1.4. Metodología y Herramientas
+- [Introducción](#Introducción)
 
 ## 🔍 2. ANÁLISIS DE REQUISITOS
 -  2.1. Especificación de Requisitos Funcionales
