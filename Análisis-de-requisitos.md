@@ -629,7 +629,7 @@
 
 ---
 
-### Caso de Uso del Cocinero
+### Casos de Uso del Cocinero
 
 <img width="712" height="215" alt="image" src="https://github.com/user-attachments/assets/b9c9228e-41cd-45ee-8c05-92ad74115cfd" />
 
@@ -683,7 +683,7 @@
 
 ---
 
-### Caso de Uso del Operario
+### Casos de Uso del Operario
 
 <img width="785" height="637" alt="image" src="https://github.com/user-attachments/assets/fb7c8c1c-e970-4106-b57d-b8f91d71bcbf" />
 
@@ -946,7 +946,7 @@
 - Quejas recurrentes
 - Desviaciones en costos
 
-### Caso de Uso del Repartidor
+### Casos de Uso del Repartidor
 
 <img width="912" height="542" alt="image" src="https://github.com/user-attachments/assets/85352762-0758-451d-af56-356f32faeb79" />
 
