@@ -56,7 +56,9 @@
 
 - ### [Diagramas UML](https://github.com/Juaanantonioo/iw2025-2026-Fast-Tasty/wiki/Dise%C3%B1o-del-Sistema#diagramas-uml)
 
-   -  #### [Diagrama de clases del dominio](https://github.com/Juaanantonioo/iw2025-2026-Fast-Tasty/wiki/Dise%C3%B1o-del-Sistema#diagrama-de-clases-del-dominio)
+-  ### [Diagrama de clases del dominio](https://github.com/Juaanantonioo/iw2025-2026-Fast-Tasty/wiki/Dise%C3%B1o-del-Sistema#diagrama-de-clases-del-dominio)
+
+-  ### [Diagrama de Arquitectura Física](https://github.com/Juaanantonioo/iw2025-2026-Fast-Tasty/wiki/Dise%C3%B1o-del-Sistema#diagrama-de-arquitectura-f%C3%ADsica)
 
 
 - ### Modelo C4
